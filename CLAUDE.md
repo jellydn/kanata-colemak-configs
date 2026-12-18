@@ -145,7 +145,7 @@ These protocols guide specific workflows:
 
 # important-instruction-reminders
 Do what has been asked; nothing more, nothing less.
-Exception: if you find a bug that is not related to the task, you can open an issue with `gh issue create --label agent-found` (if the label is missing, create it first with `gh label create agent-found`). This does not need consensus. Do not fix the bug.
+Exception: if you find a bug that is not related to the task, open an issue with `gh issue create --label agent-found` (if the label is missing, create it first with `gh label create agent-found`). This does not need consensus. Do not fix the bug.
 NEVER create files unless they're absolutely necessary for achieving your goal.
 ALWAYS prefer editing an existing file to creating a new one.
 NEVER proactively create documentation files (*.md) or README files. Only create documentation files if explicitly requested by the User.
